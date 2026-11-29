@@ -1,4 +1,4 @@
-# Abdullah Ali Elsherif (عبد الله علي الشريف)
+# Abdullah Aly Elsherif (عبد الله علي الشريف)
 
 Self-taught full-stack developer from Tanta, Egypt. About 5 years of learning and building. Also known online as `3bdullahelsherif` and `3bdullahaly`.
 
